@@ -1,0 +1,59 @@
+{
+	"_version": "1.14.0",
+	"sap.app": {
+		"id": "com.incture.jnj_announcements_uicard",
+		"type": "card",
+		"title": "Announcements",
+		"subTitle": "",
+		"applicationVersion": {
+			"version": "1.0.0"
+		}
+	},
+	"sap.ui": {
+		"technology": "UI5",
+		"deviceTypes": {
+			"desktop": true,
+			"phone": true,
+			"tablet": true
+		},
+		"icons": {
+			"icon": "sap-icon://list"
+		}
+	},
+	"sap.ui5": {
+		"rootView": {
+			"viewName": "com.incture.jnj_announcements_uicard.View",
+			"type": "XML",
+			"async": true,
+			"id": "app"
+		},
+		"dependencies": {
+			"minUI5Version": "1.38",
+			"libs": {
+				"sap.m": {}
+			}
+		},
+		"resources": {
+			"css": [
+				{
+					"uri": "css/style.css"
+				}
+			]
+		},
+		"models": {
+			"iframeModel": {
+			  "type": "sap.ui.model.json.JSONModel"
+			}
+		}
+	},
+	"sap.card": {
+		"type": "Component",
+		"designtime": "dt/configuration",
+		"header": {
+			"title": "Announcements"
+		}
+	},
+	"sap.platform.mobilecards": {
+		"compatible": false
+	}
+}

@@ -1,0 +1,16 @@
+<mvc:View
+    xmlns:core="sap.ui.core"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:html="http://www.w3.org/1999/xhtml"
+    width="100%"
+    displayBlock="true"
+    controllerName="com.incture.jnj_announcements_uicard.Card"
+>
+    <VBox
+        id="idIframeVBox"
+        class="sapUiSmallMargin cardContainer"
+    >
+        <core:HTML content="{iframeModel>/iframeContent}" />
+    </VBox>
+</mvc:View>
